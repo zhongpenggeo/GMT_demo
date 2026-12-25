@@ -1,3 +1,7 @@
+---- update ----
+AI时代用gmt画图可以考虑交给模型和agent：见 [gmt_plot_skill](https://github.com/zhongpenggeo/gmt_plot_skill)
+
+---- raw ----
 #### GMT_demo存在的意义
 1. 有道云、简书等都不支持上传文件，所以上面的脚本都缺少grd或其他输入文件，对于学习来讲不太友好，所以特意增加了GitHub来存储所有的实例，可以直接从这里下载数据和脚本去运行。
 2. 另一方面，我个人的数据管理比较混乱，之前写过的很多GMT脚本都丢失了，导致后期经常要重写，因此利用GitHub作为一个GMT脚本的积累，也不失为一个好办法
